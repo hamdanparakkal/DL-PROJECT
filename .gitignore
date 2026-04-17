@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+resume_model/
+.env
+venv/
+env/
+*.egg-info/
+.DS_Store 
